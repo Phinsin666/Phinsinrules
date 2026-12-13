@@ -3,7 +3,7 @@
 #!author = Phinsin666
 #!homepage = https://github.com/Phinsin666/Phinsinrules
 #!system = iOS,iPadOS,macOS
-#!date = 2026-11-26
+#!date = 2026-12-13
 #!type = normal
 
 [Host]
@@ -109,6 +109,17 @@ chinaunicom.cn = server:https://dns.alidns.com/dns-query
 *.chinaunicom.cn = server:https://dns.alidns.com/dns-query
 unicompayment.com = server:https://dns.alidns.com/dns-query
 *.unicompayment.com = server:https://dns.alidns.com/dns-query
+
+ugnas.com = server:https://dns.alidns.com/dns-query
+*.ugnas.com = server:https://dns.alidns.com/dns-query
+ugreen.cloud = server:https://dns.alidns.com/dns-query
+*.ugreen.cloud = server:https://dns.alidns.com/dns-query
+ugreen.com = server:https://dns.alidns.com/dns-query
+*.ugreen.com = server:https://dns.alidns.com/dns-query
+ugreen.com.cn = server:https://dns.alidns.com/dns-query
+*.ugreen.com.cn = server:https://dns.alidns.com/dns-query
+ug.link = server:https://dns.alidns.com/dns-query
+*.ug.link = server:https://dns.alidns.com/dns-query
 
 126.com = server:https://dns.alidns.com/dns-query
 *.126.com = server:https://dns.alidns.com/dns-query
@@ -246,6 +257,11 @@ DOMAIN-SUFFIX,10010.com,DIRECT
 DOMAIN-SUFFIX,10010.cn,DIRECT
 DOMAIN-SUFFIX,chinaunicom.cn,DIRECT
 DOMAIN-SUFFIX,unicompayment.com,DIRECT
+DOMAIN-SUFFIX,ugnas.com,DIRECT
+DOMAIN-SUFFIX,ugreen.cloud,DIRECT
+DOMAIN-SUFFIX,ugreen.com,DIRECT
+DOMAIN-SUFFIX,ugreen.com.cn,DIRECT
+DOMAIN-SUFFIX,ug.link,DIRECT
 DOMAIN-SUFFIX,126.com,DIRECT
 DOMAIN-SUFFIX,126.net,DIRECT
 DOMAIN-SUFFIX,163.com,DIRECT

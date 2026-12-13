@@ -1,6 +1,6 @@
 # 国内 CDN/DNS 优化域名
 # 一行一个根域名；Loon 插件与 Mihomo 规则由此清单同步维护。
-# 更新日期：2026-11-26
+# 更新日期：2026-12-13
 
 # 115 网盘
 115.com
@@ -68,6 +68,13 @@ kimi.com
 10010.cn
 chinaunicom.cn
 unicompayment.com
+
+# 绿联 NAS
+ugnas.com
+ugreen.cloud
+ugreen.com
+ugreen.com.cn
+ug.link
 
 # 常用国内服务与 CDN
 126.com
