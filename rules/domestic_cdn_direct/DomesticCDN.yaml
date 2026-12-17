@@ -1,5 +1,5 @@
 # 国内 CDN/DNS 优化域名（Mihomo rule-provider）
-# 更新日期：2026-12-13
+# 更新日期：2026-12-17
 payload:
   - '+.115.com'
   - '+.115cdn.com'
@@ -55,6 +55,10 @@ payload:
   - '+.ugreen.com'
   - '+.ugreen.com.cn'
   - '+.ug.link'
+  - '+.zhongan.com'
+  - '+.zhongan.io'
+  - '+.zacdn.cn'
+  - '+.za-doctor.com'
   - '+.126.com'
   - '+.126.net'
   - '+.163.com'

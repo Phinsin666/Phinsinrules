@@ -3,7 +3,7 @@
 #!author = Phinsin666
 #!homepage = https://github.com/Phinsin666/Phinsinrules
 #!system = iOS,iPadOS,macOS
-#!date = 2026-12-13
+#!date = 2026-12-17
 #!type = normal
 
 [Host]
@@ -120,6 +120,15 @@ ugreen.com.cn = server:https://dns.alidns.com/dns-query
 *.ugreen.com.cn = server:https://dns.alidns.com/dns-query
 ug.link = server:https://dns.alidns.com/dns-query
 *.ug.link = server:https://dns.alidns.com/dns-query
+
+zhongan.com = server:https://dns.alidns.com/dns-query
+*.zhongan.com = server:https://dns.alidns.com/dns-query
+zhongan.io = server:https://dns.alidns.com/dns-query
+*.zhongan.io = server:https://dns.alidns.com/dns-query
+zacdn.cn = server:https://dns.alidns.com/dns-query
+*.zacdn.cn = server:https://dns.alidns.com/dns-query
+za-doctor.com = server:https://dns.alidns.com/dns-query
+*.za-doctor.com = server:https://dns.alidns.com/dns-query
 
 126.com = server:https://dns.alidns.com/dns-query
 *.126.com = server:https://dns.alidns.com/dns-query
@@ -262,6 +271,10 @@ DOMAIN-SUFFIX,ugreen.cloud,DIRECT
 DOMAIN-SUFFIX,ugreen.com,DIRECT
 DOMAIN-SUFFIX,ugreen.com.cn,DIRECT
 DOMAIN-SUFFIX,ug.link,DIRECT
+DOMAIN-SUFFIX,zhongan.com,DIRECT
+DOMAIN-SUFFIX,zhongan.io,DIRECT
+DOMAIN-SUFFIX,zacdn.cn,DIRECT
+DOMAIN-SUFFIX,za-doctor.com,DIRECT
 DOMAIN-SUFFIX,126.com,DIRECT
 DOMAIN-SUFFIX,126.net,DIRECT
 DOMAIN-SUFFIX,163.com,DIRECT

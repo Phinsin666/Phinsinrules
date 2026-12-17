@@ -1,6 +1,6 @@
 # 国内 CDN/DNS 优化域名
 # 一行一个根域名；Loon 插件与 Mihomo 规则由此清单同步维护。
-# 更新日期：2026-12-13
+# 更新日期：2026-12-17
 
 # 115 网盘
 115.com
@@ -75,6 +75,12 @@ ugreen.cloud
 ugreen.com
 ugreen.com.cn
 ug.link
+
+# 众安保险
+zhongan.com
+zhongan.io
+zacdn.cn
+za-doctor.com
 
 # 常用国内服务与 CDN
 126.com
