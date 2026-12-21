@@ -3,7 +3,7 @@
 #!author = Phinsin666
 #!homepage = https://github.com/Phinsin666/Phinsinrules
 #!system = iOS,iPadOS,macOS
-#!date = 2026-12-17
+#!date = 2026-12-21
 #!type = normal
 
 [Host]
@@ -129,6 +129,9 @@ zacdn.cn = server:https://dns.alidns.com/dns-query
 *.zacdn.cn = server:https://dns.alidns.com/dns-query
 za-doctor.com = server:https://dns.alidns.com/dns-query
 *.za-doctor.com = server:https://dns.alidns.com/dns-query
+
+e-chinalife.com = server:https://dns.alidns.com/dns-query
+*.e-chinalife.com = server:https://dns.alidns.com/dns-query
 
 126.com = server:https://dns.alidns.com/dns-query
 *.126.com = server:https://dns.alidns.com/dns-query
@@ -275,6 +278,7 @@ DOMAIN-SUFFIX,zhongan.com,DIRECT
 DOMAIN-SUFFIX,zhongan.io,DIRECT
 DOMAIN-SUFFIX,zacdn.cn,DIRECT
 DOMAIN-SUFFIX,za-doctor.com,DIRECT
+DOMAIN-SUFFIX,e-chinalife.com,DIRECT
 DOMAIN-SUFFIX,126.com,DIRECT
 DOMAIN-SUFFIX,126.net,DIRECT
 DOMAIN-SUFFIX,163.com,DIRECT
