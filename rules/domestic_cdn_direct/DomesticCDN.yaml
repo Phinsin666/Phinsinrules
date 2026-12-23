@@ -1,5 +1,5 @@
 # 国内 CDN/DNS 优化域名（Mihomo rule-provider）
-# 更新日期：2026-12-21
+# 更新日期：2026-12-23
 payload:
   - '+.115.com'
   - '+.115cdn.com'
@@ -33,6 +33,13 @@ payload:
   - '+.volces.com'
   - '+.bytescm.com'
   - '+.zijieapi.com'
+  - '+.applogcdn.com'
+  - '+.yhgfb-cn-static.com'
+  - '+.bytegecko.com'
+  - '+.bytegoofy.com'
+  - '+.bytetcc.com'
+  - '+.ibytedapm.com'
+  - '+.bytehwm.com'
   - '+.ebanma.com'
   - '+.z-onesoft.com'
   - '+.saicmotor.com'

@@ -3,7 +3,7 @@
 #!author = Phinsin666
 #!homepage = https://github.com/Phinsin666/Phinsinrules
 #!system = iOS,iPadOS,macOS
-#!date = 2026-12-21
+#!date = 2026-12-23
 #!type = normal
 
 [Host]
@@ -72,6 +72,20 @@ bytescm.com = server:https://dns.alidns.com/dns-query
 *.bytescm.com = server:https://dns.alidns.com/dns-query
 zijieapi.com = server:https://dns.alidns.com/dns-query
 *.zijieapi.com = server:https://dns.alidns.com/dns-query
+applogcdn.com = server:https://dns.alidns.com/dns-query
+*.applogcdn.com = server:https://dns.alidns.com/dns-query
+yhgfb-cn-static.com = server:https://dns.alidns.com/dns-query
+*.yhgfb-cn-static.com = server:https://dns.alidns.com/dns-query
+bytegecko.com = server:https://dns.alidns.com/dns-query
+*.bytegecko.com = server:https://dns.alidns.com/dns-query
+bytegoofy.com = server:https://dns.alidns.com/dns-query
+*.bytegoofy.com = server:https://dns.alidns.com/dns-query
+bytetcc.com = server:https://dns.alidns.com/dns-query
+*.bytetcc.com = server:https://dns.alidns.com/dns-query
+ibytedapm.com = server:https://dns.alidns.com/dns-query
+*.ibytedapm.com = server:https://dns.alidns.com/dns-query
+bytehwm.com = server:https://dns.alidns.com/dns-query
+*.bytehwm.com = server:https://dns.alidns.com/dns-query
 
 ebanma.com = server:https://dns.alidns.com/dns-query
 *.ebanma.com = server:https://dns.alidns.com/dns-query
@@ -252,6 +266,13 @@ DOMAIN-SUFFIX,iesdouyin.com,DIRECT
 DOMAIN-SUFFIX,volces.com,DIRECT
 DOMAIN-SUFFIX,bytescm.com,DIRECT
 DOMAIN-SUFFIX,zijieapi.com,DIRECT
+DOMAIN-SUFFIX,applogcdn.com,DIRECT
+DOMAIN-SUFFIX,yhgfb-cn-static.com,DIRECT
+DOMAIN-SUFFIX,bytegecko.com,DIRECT
+DOMAIN-SUFFIX,bytegoofy.com,DIRECT
+DOMAIN-SUFFIX,bytetcc.com,DIRECT
+DOMAIN-SUFFIX,ibytedapm.com,DIRECT
+DOMAIN-SUFFIX,bytehwm.com,DIRECT
 DOMAIN-SUFFIX,ebanma.com,DIRECT
 DOMAIN-SUFFIX,z-onesoft.com,DIRECT
 DOMAIN-SUFFIX,saicmotor.com,DIRECT
