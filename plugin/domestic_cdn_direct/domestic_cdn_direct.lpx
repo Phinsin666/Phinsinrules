@@ -3,7 +3,7 @@
 #!author = Phinsin666
 #!homepage = https://github.com/Phinsin666/Phinsinrules
 #!system = iOS,iPadOS,macOS
-#!date = 2026-12-23
+#!date = 2026-12-25
 #!type = normal
 
 [Host]
@@ -146,6 +146,19 @@ za-doctor.com = server:https://dns.alidns.com/dns-query
 
 e-chinalife.com = server:https://dns.alidns.com/dns-query
 *.e-chinalife.com = server:https://dns.alidns.com/dns-query
+
+mijia.tech = server:https://dns.alidns.com/dns-query
+*.mijia.tech = server:https://dns.alidns.com/dns-query
+miinsurtech.com = server:https://dns.alidns.com/dns-query
+*.miinsurtech.com = server:https://dns.alidns.com/dns-query
+miot-spec.org = server:https://dns.alidns.com/dns-query
+*.miot-spec.org = server:https://dns.alidns.com/dns-query
+mi-img.com = server:https://dns.alidns.com/dns-query
+*.mi-img.com = server:https://dns.alidns.com/dns-query
+xiaomi.net = server:https://dns.alidns.com/dns-query
+*.xiaomi.net = server:https://dns.alidns.com/dns-query
+miui.com = server:https://dns.alidns.com/dns-query
+*.miui.com = server:https://dns.alidns.com/dns-query
 
 126.com = server:https://dns.alidns.com/dns-query
 *.126.com = server:https://dns.alidns.com/dns-query
@@ -300,6 +313,12 @@ DOMAIN-SUFFIX,zhongan.io,DIRECT
 DOMAIN-SUFFIX,zacdn.cn,DIRECT
 DOMAIN-SUFFIX,za-doctor.com,DIRECT
 DOMAIN-SUFFIX,e-chinalife.com,DIRECT
+DOMAIN-SUFFIX,mijia.tech,DIRECT
+DOMAIN-SUFFIX,miinsurtech.com,DIRECT
+DOMAIN-SUFFIX,miot-spec.org,DIRECT
+DOMAIN-SUFFIX,mi-img.com,DIRECT
+DOMAIN-SUFFIX,xiaomi.net,DIRECT
+DOMAIN-SUFFIX,miui.com,DIRECT
 DOMAIN-SUFFIX,126.com,DIRECT
 DOMAIN-SUFFIX,126.net,DIRECT
 DOMAIN-SUFFIX,163.com,DIRECT

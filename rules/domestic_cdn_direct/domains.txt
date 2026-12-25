@@ -1,6 +1,6 @@
 # 国内 CDN/DNS 优化域名
 # 一行一个根域名；Loon 插件与 Mihomo 规则由此清单同步维护。
-# 更新日期：2026-12-23
+# 更新日期：2026-12-25
 
 # 115 网盘
 115.com
@@ -91,6 +91,14 @@ za-doctor.com
 
 # 中国人寿 / 国寿 E 店
 e-chinalife.com
+
+# 米家 / 小米 IoT
+mijia.tech
+miinsurtech.com
+miot-spec.org
+mi-img.com
+xiaomi.net
+miui.com
 
 # 常用国内服务与 CDN
 126.com
