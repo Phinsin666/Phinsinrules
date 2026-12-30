@@ -1,5 +1,5 @@
 # 国内 CDN/DNS 优化域名（Mihomo rule-provider）
-# 更新日期：2026-12-25
+# 更新日期：2026-12-30
 payload:
   - '+.115.com'
   - '+.115cdn.com'
@@ -73,6 +73,13 @@ payload:
   - '+.mi-img.com'
   - '+.xiaomi.net'
   - '+.miui.com'
+  - '+.wxgateway.com'
+  - '+.fosun-uhi.com'
+  - '+.qixin18.com'
+  - '+.huizecdn.com'
+  - '+.hzins.net'
+  - '+.hzins.com'
+  - '+.alibabachengdun.com'
   - '+.126.com'
   - '+.126.net'
   - '+.163.com'

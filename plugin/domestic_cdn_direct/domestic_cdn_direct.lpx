@@ -3,7 +3,7 @@
 #!author = Phinsin666
 #!homepage = https://github.com/Phinsin666/Phinsinrules
 #!system = iOS,iPadOS,macOS
-#!date = 2026-12-25
+#!date = 2026-12-30
 #!type = normal
 
 [Host]
@@ -159,6 +159,21 @@ xiaomi.net = server:https://dns.alidns.com/dns-query
 *.xiaomi.net = server:https://dns.alidns.com/dns-query
 miui.com = server:https://dns.alidns.com/dns-query
 *.miui.com = server:https://dns.alidns.com/dns-query
+
+wxgateway.com = server:https://dns.alidns.com/dns-query
+*.wxgateway.com = server:https://dns.alidns.com/dns-query
+fosun-uhi.com = server:https://dns.alidns.com/dns-query
+*.fosun-uhi.com = server:https://dns.alidns.com/dns-query
+qixin18.com = server:https://dns.alidns.com/dns-query
+*.qixin18.com = server:https://dns.alidns.com/dns-query
+huizecdn.com = server:https://dns.alidns.com/dns-query
+*.huizecdn.com = server:https://dns.alidns.com/dns-query
+hzins.net = server:https://dns.alidns.com/dns-query
+*.hzins.net = server:https://dns.alidns.com/dns-query
+hzins.com = server:https://dns.alidns.com/dns-query
+*.hzins.com = server:https://dns.alidns.com/dns-query
+alibabachengdun.com = server:https://dns.alidns.com/dns-query
+*.alibabachengdun.com = server:https://dns.alidns.com/dns-query
 
 126.com = server:https://dns.alidns.com/dns-query
 *.126.com = server:https://dns.alidns.com/dns-query
@@ -319,6 +334,13 @@ DOMAIN-SUFFIX,miot-spec.org,DIRECT
 DOMAIN-SUFFIX,mi-img.com,DIRECT
 DOMAIN-SUFFIX,xiaomi.net,DIRECT
 DOMAIN-SUFFIX,miui.com,DIRECT
+DOMAIN-SUFFIX,wxgateway.com,DIRECT
+DOMAIN-SUFFIX,fosun-uhi.com,DIRECT
+DOMAIN-SUFFIX,qixin18.com,DIRECT
+DOMAIN-SUFFIX,huizecdn.com,DIRECT
+DOMAIN-SUFFIX,hzins.net,DIRECT
+DOMAIN-SUFFIX,hzins.com,DIRECT
+DOMAIN-SUFFIX,alibabachengdun.com,DIRECT
 DOMAIN-SUFFIX,126.com,DIRECT
 DOMAIN-SUFFIX,126.net,DIRECT
 DOMAIN-SUFFIX,163.com,DIRECT

@@ -1,6 +1,6 @@
 # 国内 CDN/DNS 优化域名
 # 一行一个根域名；Loon 插件与 Mihomo 规则由此清单同步维护。
-# 更新日期：2026-12-25
+# 更新日期：2026-12-30
 
 # 115 网盘
 115.com
@@ -99,6 +99,15 @@ miot-spec.org
 mi-img.com
 xiaomi.net
 miui.com
+
+# 微信小程序 / 复星联合健康 / 慧择保险
+wxgateway.com
+fosun-uhi.com
+qixin18.com
+huizecdn.com
+hzins.net
+hzins.com
+alibabachengdun.com
 
 # 常用国内服务与 CDN
 126.com
