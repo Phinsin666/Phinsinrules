@@ -45,3 +45,11 @@ rule-providers:
 ```yaml
 - RULE-SET,DomesticCDN,DIRECT
 ```
+
+## Apple 网页端解锁分流（AppleWeb）
+
+仅将 Apple 官网及 Music / TV / App Store / Podcasts / Books 等网页端与前端 API 路由至指定海外代理（例如 `手动选择`），保留 App Store 下载、系统更新及苹果地理服务继续走原 `App Store` 策略组。
+
+- Loon 网页端规则：`rules/AppleWeb.list`
+- Loon 基础兜底规则（当本地 `[Rule]` 移除 `apple.com` 兜底时放在 `AppleWeb.list` 之后）：`rules/AppleAppStore.list`
+- Mihomo/Clash 规则集（`classical`）：`rules/AppleWeb.yaml`

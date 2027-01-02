@@ -1,0 +1,6 @@
+# Apple 基础与 App Store 兜底规则（配合 AppleWeb.list 使用，放在 AppleWeb.list 之后）
+# Updated: 2027-01-02
+DOMAIN-SUFFIX,apple.com
+DOMAIN-SUFFIX,cdn-apple.com
+DOMAIN-SUFFIX,aaplimg.com
+DOMAIN-SUFFIX,mzstatic.com

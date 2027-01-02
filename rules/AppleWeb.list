@@ -1,0 +1,23 @@
+# Apple Web & Media Storefront (解除网页端/媒体端强制锁区 cn)
+# Updated: 2027-01-02
+# Apple 官网 / 商店 / 支持 / 开发者网页
+DOMAIN,apple.com
+DOMAIN,www.apple.com
+DOMAIN,store.apple.com
+DOMAIN,support.apple.com
+DOMAIN,discussions.apple.com
+DOMAIN,developer.apple.com
+DOMAIN,docs-assets.developer.apple.com
+# Apple Music / Classical / TV / App Store / Podcasts / Books / News / Fitness 网页及前端 API
+DOMAIN-SUFFIX,music.apple.com
+DOMAIN-SUFFIX,tv.apple.com
+DOMAIN-SUFFIX,apps.apple.com
+DOMAIN-SUFFIX,podcasts.apple.com
+DOMAIN-SUFFIX,books.apple.com
+DOMAIN-SUFFIX,news.apple.com
+DOMAIN-SUFFIX,fitness.apple.com
+DOMAIN,amp-api.media.apple.com
+# 网页跳转与 Web 播放/目录 API（保留 iosapps/osxapps.itunes.apple.com 直连）
+DOMAIN,itunes.apple.com
+DOMAIN,play.itunes.apple.com
+DOMAIN,uts-api.itunes.apple.com
